@@ -5,7 +5,7 @@ Data team:
 https://github.com/wooing1084/AI_commentary_application_for_sports\
 
 Service Team:
-https://github.com/hyoseong-Choi/P-project-team3
+https://github.com/hyoseong-Choi/P-project-team3,
 https://github.com/RyuKwanKon/AI_comentary_front
 
 ## **Introduction** - Why This Project?
