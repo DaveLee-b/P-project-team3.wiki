@@ -6,6 +6,7 @@ AI-based broadcasting services have been increasing. Previously, broadcasting se
 
 ### **[Text-Based Broadcasting, Naver Sports]**
 Broadcast that outputs important events based on simple text.
+
 <img src="https://github.com/DaveLee-b/P-project-team3/assets/76063864/32bd9e1c-e591-42c9-becc-26fe2e44e2a4"/>
 
 ### **[Visualizing Player Info, NBA]**
