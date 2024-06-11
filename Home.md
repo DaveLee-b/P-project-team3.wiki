@@ -8,7 +8,7 @@ Service Team:
 https://github.com/hyoseong-Choi/P-project-team3,
 https://github.com/RyuKwanKon/AI_comentary_front
 
-## **Introduction** - Why This Project?
+## **Introduction** 
 
 AI-based broadcasting services have been increasing. Previously, broadcasting services focused on text-based broadcasting or visualizing player information in videos.
 
@@ -21,7 +21,7 @@ Broadcast that outputs important events based on simple text.
 Track players' status and shot success rates and use it for broadcasting.
 <img src="https://github.com/DaveLee-b/P-project-team3/assets/76063864/25549924-9854-4cb5-bbe7-9ff856e8a950"/>
 
-## **Service Architecture** - Overall Service Operation
+## **Service Architecture** 
 
 ![Service Architecture](https://github.com/DaveLee-b/P-project-team3/assets/76063864/f33f1ba8-5251-498b-9950-1a85c6c6cbab)
 
@@ -120,7 +120,7 @@ Commentary Example
 + ReactPlayer == 2.13.0
 + Axios == 1.6.2
 
-## **Commentary API** - API Specification
+## **Commentary API** 
 ![API Specification](https://github.com/hyoseong-Choi/P-project-team3/assets/105284587/2c103cb6-1ef3-4266-963c-c48d423a847b)
 | Name                | HTTP Method | API Path                      | Request                                                                                           | Response |
 |---------------------|-------------|-------------------------------|---------------------------------------------------------------------------------------------------|----------|
@@ -129,6 +129,6 @@ Commentary Example
 | Stream Video        | GET         | 52.79.167.196:8080/video      | ResponseEntity&lt;ResourceRegion&gt;content-type = "video/mp4"                                    |
 | Stream 2D Video     | GET         | 52.79.167.196:8080/2d-video   | ResponseEntity&lt;ResourceRegion&gt;content-type = "video/mp4"                                    |
 
-## **Demo** - Demo Video
+## **Demo** 
 
 [Demo Video Link](https://github.com/RyuKwanKon/AI_comentary_front/assets/97783148/abe54835-68da-4f38-96bb-f900fd0ab01b)
