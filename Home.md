@@ -1,4 +1,6 @@
 # P-Project-team3
+![스크린샷(403)](https://github.com/DaveLee-b/P-project-team3/assets/76063864/c6d36453-c7f4-4d9e-8072-63ce5338ca10)
+
 
 ## **Introduction** - Why This Project?
 
