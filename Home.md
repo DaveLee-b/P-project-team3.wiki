@@ -2,7 +2,7 @@
 ![스크린샷(403)](https://github.com/DaveLee-b/P-project-team3/assets/76063864/c6d36453-c7f4-4d9e-8072-63ce5338ca10)
 
 Data team:
-https://github.com/wooing1084/AI_commentary_application_for_sports\
+https://github.com/wooing1084/AI_commentary_application_for_sports
 
 Service Team:
 https://github.com/hyoseong-Choi/P-project-team3,
